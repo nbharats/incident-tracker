@@ -19,7 +19,9 @@ Register and login (JWT), create and delete incidents, severity levels, status w
 ## Screenshots
 ![Login](screenshots/login.png)
 ![Incidents](screenshots/incidents.png)
-![Code0](screenshots/code0.png)
+![Code0_1](screenshots/code0_1.png)
+![Code0_2](screenshots/code0_2.png)
+![Code0_3](screenshots/code0_3.png)
 
 ## Run the frontend
 cd client, npm install, npm run dev
