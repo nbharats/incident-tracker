@@ -1,0 +1,26 @@
+### Use the "REST Client" VS Code extension. Paste your token below after registering.
+@api = http://localhost:5000/api
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWY3NTBhYmFiOTVmYzQyNjNlZjEzMyIsImlhdCI6MTc5NzIyMzgxNCwiZXhwIjoxNzk3MzEwMjE0fQ.B8CIfe4TAeEg3E0x5kQdW9zcqdr5bVdFOhhqkO_kXI0
+
+### Register
+POST {{api}}/auth/register
+Content-Type: application/json
+
+{ "name": "Test", "email": "test@example.com", "password": "secret123" }
+
+### Login
+POST {{api}}/auth/login
+Content-Type: application/json
+
+{ "email": "test@example.com", "password": "secret123" }
+
+### Create incident
+POST {{api}}/incidents
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "title": "API returning 500", "severity": "High" }
+
+### List incidents
+GET {{api}}/incidents
+Authorization: Bearer {{token}}
