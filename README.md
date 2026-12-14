@@ -12,3 +12,23 @@ MongoDB, Express.js, React.js, Node.js
 2. npm install
 3. Copy .env.example to .env and fill in the values
 4. npm run dev
+
+## Features
+Register and login (JWT), create and delete incidents, severity levels, status workflow. Notes are available through the API.
+
+## Screenshots
+![Login](screenshots/login.png)
+![Incidents](screenshots/incidents.png)
+![Code0](screenshots/code0.png)
+
+## Run the frontend
+cd client, npm install, npm run dev
+
+## AI usage
+Starting code came from Claude. I used Code0 for:
+1. Understanding the project: [what I checked, result]
+2. Stats API: [what I checked, result]
+3. Code review: [what I checked, result]
+
+## Known limitations
+Refreshing logs you out. No notes screen or search. Limited testing.
