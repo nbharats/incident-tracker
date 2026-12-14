@@ -28,9 +28,9 @@ cd client, npm install, npm run dev
 
 ## AI usage
 Starting code came from Claude. I used Code0 for:
-1. Understanding the project: [what I checked, result]
-2. Stats API: [what I checked, result]
-3. Code review: [what I checked, result]
+1. Understanding the project: it explained the create-incident flow (route, JWT middleware, Mongoose, MongoDB). I compared this with the code.
+2. Stats API: it generated GET /stats to count the user's incidents by status. I reviewed it but have not added it.
+3. Code review: it reported SQL injection, XSS and missing type checks. I checked these: the app uses MongoDB, login checks input types and React escapes text, so the main claims did not apply.
 
 ## Known limitations
 Refreshing logs you out. No notes screen or search. Limited testing.
